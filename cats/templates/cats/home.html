@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <title>Cat Facts Logger</title>
+  </head>
+  <body>
+    <h1>Cat Facts Logger ^.^</h1>
+
+    {% if message %}
+      <p><strong>{{ message }}</strong></p>
+    {% endif %}
+
+    <p>
+      <a href="/fetch/">Buscar um fato e salvar</a>
+    </p>
+
+    <p>
+      <a href="/admin/">Abrir admin</a>
+    </p>
+  </body>
+</html>
